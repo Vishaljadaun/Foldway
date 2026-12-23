@@ -1,0 +1,7 @@
+project_id = "foldway"
+
+[functions.foldway-register]
+verify_jwt = false
+
+[functions.foldway-drive]
+verify_jwt = false
